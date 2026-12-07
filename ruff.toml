@@ -1,0 +1,8 @@
+line-length = 120
+target-version = "py312"
+extend-exclude = ["planner/migrations"]
+
+[lint]
+select = ["E", "F", "W", "B", "UP", "SIM", "I"]
+# zip() over sequences whose lengths are equal by construction, or deliberately offset (pairwise).
+ignore = ["B905"]
